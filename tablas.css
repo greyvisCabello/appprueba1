@@ -1,0 +1,51 @@
+.glass-wrapper {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 40px;
+    border-radius: 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.glass-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 8px;
+    color: white;
+}
+
+.glass-table thead th {
+    background: rgb(57, 18, 214);
+    padding: 15px;
+    text-transform: uppercase;
+    font-size: 20px;
+    letter-spacing: 2px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-table tbody td {
+    background: rgba(219, 15, 15, 0.05);
+    backdrop-filter: blur(10px);
+    font-size: 30px;
+    padding: 15px;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Redondear esquinas de las filas */
+.glass-table tbody td:first-child {
+    border-left: 1px solid rgba(231, 10, 10, 0.1);
+    border-radius: 12px 0 0 12px;
+}
+.glass-table tbody td:last-child {
+    border-right: 1px solid rgba(245, 13, 13, 0.1);
+    border-radius: 0 12px 12px 0;
+}
+
+.glass-table tbody tr:hover td {
+    background: rgba(255, 255, 255, 0.15);
+    transform: scale(1.01);
+    transition: all 0.3s ease;
+}
+
+
+

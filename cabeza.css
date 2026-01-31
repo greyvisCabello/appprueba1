@@ -1,0 +1,14 @@
+.contenedor-imagen {
+  width: 100%;
+  height: 60vh; /* Ajusta la altura (60% de la pantalla) */
+  overflow: hidden; /* Evita que la imagen sobresalga */
+  
+}
+
+.contenedor-imagen img {
+  width: 100%;
+  height: 80%;
+  /* La propiedad mágica para que no se deforme */
+  object-fit: cover; 
+  object-position: center; /* Centra la imagen si se recorta */
+}

@@ -1,0 +1,25 @@
+.fila-logos {
+  display: flex;
+  flex-direction: row;      /* Alineación horizontal */
+  flex-wrap: nowrap;        /* Prohíbe el salto de línea */
+  justify-content: center;  /* Centra el grupo de logos */
+  align-items: center;      /* Alineación vertical */
+  gap: 30px;                /* Espacio entre logos */
+  overflow-x: hidden;       /* Oculta lo que sobrepase el ancho */
+}
+
+.fila-logos img {
+  max-height: 50px;         /* Controla el tamaño uniforme */
+  width: auto;              /* Mantiene la proporción */
+  object-fit: contain;
+}
+
+/* Ajuste opcional para pantallas pequeñas */
+@media (max-width: 600px) {
+  .fila-logos {
+    gap: 15px;
+    justify-content: flex-start;
+    overflow-x: auto;       /* Permite scroll si la pantalla es muy angosta */
+    padding: 0 20px;
+  }
+}
